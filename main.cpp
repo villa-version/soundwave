@@ -37,15 +37,15 @@ public:
         channelCount = sb.getChannelCount();
     }
 
-    const sf::Int16* getSamples() const {
+    inline const sf::Int16* getSamples() const {
         return samples;
     }
 
-    std::size_t getSampleCount() const {
+    inline std::size_t getSampleCount() const {
         return sampleCount;
     }
 
-    unsigned int getSampleRate() const {
+    inline unsigned int getSampleRate() const {
         return sampleRate;
     }
 
@@ -84,7 +84,7 @@ public:
 
     }
 
-    const sf::VertexArray& getLine() const {
+    inline const sf::VertexArray& getLine() const {
         return line;
     }
 
@@ -120,7 +120,7 @@ public:
 
 
 class App {
-    std::string filename = "Music/probkiuint16.wav";
+    std::string filename = "Music/podkovanuint16.wav";
     sf::RenderWindow window;
     SoundReader sr;
     Wave wave;
